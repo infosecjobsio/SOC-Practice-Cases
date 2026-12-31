@@ -54,7 +54,7 @@ Each walkthrough ends with lines you can use. Call it practice and never a job. 
 ## Keep going
 
 - **New to this?** Our [free Security+ guide](https://github.com/infosecjobsio/Free-Security-Plus-SY0-801-Study-Guide) has 24 short labs that teach the pieces.
-- **Not sure which certification comes next?** See the [cert roadmap](https://infosecjobs.io/cert-roadmap).
+- **Not sure which certification comes next?** See the [cert roadmap](https://github.com/infosecjobsio/Cybersecurity-Certification-Roadmap), with two posters you can print.
 - **Ready to apply?** Look at [entry-level security jobs](https://infosecjobs.io/entry-level).
 
 ## Help make it better
