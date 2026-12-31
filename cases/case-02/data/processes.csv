@@ -1,0 +1,192 @@
+time,host,user,parent,parent_pid,process,pid,command_line
+2027-01-14 08:20:00,IT-LT-01,nate.olsen,userinit.exe,800,explorer.exe,5336,C:\Windows\explorer.exe
+2027-01-14 08:21:00,SAL-LT-02,will.hayes,userinit.exe,800,explorer.exe,4764,C:\Windows\explorer.exe
+2027-01-14 08:22:00,IT-LT-01,nate.olsen,explorer.exe,5336,OUTLOOK.EXE,5380,OUTLOOK.EXE
+2027-01-14 08:23:00,SAL-LT-02,will.hayes,explorer.exe,4764,OUTLOOK.EXE,4804,OUTLOOK.EXE
+2027-01-14 08:24:00,FIN-LT-07,priya.shah,userinit.exe,800,explorer.exe,3044,C:\Windows\explorer.exe
+2027-01-14 08:24:00,IT-LT-01,nate.olsen,explorer.exe,5336,browser.exe,5384,browser.exe
+2027-01-14 08:25:00,SAL-LT-02,will.hayes,explorer.exe,4764,browser.exe,4852,browser.exe
+2027-01-14 08:26:00,FIN-LT-07,priya.shah,explorer.exe,3044,OUTLOOK.EXE,3076,OUTLOOK.EXE
+2027-01-14 08:28:00,FIN-LT-07,priya.shah,explorer.exe,3044,browser.exe,3104,browser.exe
+2027-01-14 08:28:00,FIN-LT-09,tara.singh,userinit.exe,800,explorer.exe,5792,C:\Windows\explorer.exe
+2027-01-14 08:28:26,IT-LT-01,nate.olsen,explorer.exe,5336,notepad.exe,5772,notepad.exe notes.txt
+2027-01-14 08:30:00,FIN-LT-09,tara.singh,explorer.exe,5792,OUTLOOK.EXE,5816,OUTLOOK.EXE
+2027-01-14 08:30:37,SAL-LT-02,will.hayes,explorer.exe,4764,notepad.exe,5020,notepad.exe notes.txt
+2027-01-14 08:32:00,OPS-LT-11,gus.meyer,userinit.exe,800,explorer.exe,4228,C:\Windows\explorer.exe
+2027-01-14 08:32:00,FIN-LT-09,tara.singh,explorer.exe,5792,browser.exe,5828,browser.exe
+2027-01-14 08:34:00,OPS-LT-11,gus.meyer,explorer.exe,4228,OUTLOOK.EXE,4256,OUTLOOK.EXE
+2027-01-14 08:36:00,HR-LT-03,rosa.diaz,userinit.exe,800,explorer.exe,3600,C:\Windows\explorer.exe
+2027-01-14 08:36:00,OPS-LT-11,gus.meyer,explorer.exe,4228,browser.exe,4268,browser.exe
+2027-01-14 08:38:00,HR-LT-03,rosa.diaz,explorer.exe,3600,OUTLOOK.EXE,3624,OUTLOOK.EXE
+2027-01-14 08:40:00,HR-LT-03,rosa.diaz,explorer.exe,3600,browser.exe,3668,browser.exe
+2027-01-14 08:47:57,FIN-LT-07,priya.shah,explorer.exe,3044,WINWORD.EXE,3176,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 08:48:43,IT-LT-01,nate.olsen,explorer.exe,5336,notepad.exe,5480,notepad.exe notes.txt
+2027-01-14 08:50:22,HR-LT-03,rosa.diaz,explorer.exe,3600,EXCEL.EXE,4016,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 08:52:59,FIN-LT-07,priya.shah,explorer.exe,3044,Teams.exe,3380,Teams.exe
+2027-01-14 08:56:40,FIN-LT-09,tara.singh,explorer.exe,5792,EXCEL.EXE,5856,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 08:57:27,FIN-LT-07,priya.shah,explorer.exe,3044,notepad.exe,3152,notepad.exe notes.txt
+2027-01-14 09:00:03,OPS-LT-11,SYSTEM,deviceagent.exe,1200,powershell.exe,4292,powershell.exe -ExecutionPolicy Bypass -File C:\ProgramData\DeviceAgent\inventory.ps1
+2027-01-14 09:00:08,HR-LT-03,SYSTEM,deviceagent.exe,1200,powershell.exe,3688,powershell.exe -ExecutionPolicy Bypass -File C:\ProgramData\DeviceAgent\inventory.ps1
+2027-01-14 09:00:12,FIN-LT-07,SYSTEM,deviceagent.exe,1200,powershell.exe,3120,powershell.exe -ExecutionPolicy Bypass -File C:\ProgramData\DeviceAgent\inventory.ps1
+2027-01-14 09:00:19,SAL-LT-02,SYSTEM,deviceagent.exe,1200,powershell.exe,4888,powershell.exe -ExecutionPolicy Bypass -File C:\ProgramData\DeviceAgent\inventory.ps1
+2027-01-14 09:00:40,FIN-LT-09,SYSTEM,deviceagent.exe,1200,powershell.exe,5852,powershell.exe -ExecutionPolicy Bypass -File C:\ProgramData\DeviceAgent\inventory.ps1
+2027-01-14 09:00:45,IT-LT-01,SYSTEM,deviceagent.exe,1200,powershell.exe,5404,powershell.exe -ExecutionPolicy Bypass -File C:\ProgramData\DeviceAgent\inventory.ps1
+2027-01-14 09:20:00,IT-LT-01,nate.olsen,mmc.exe,2210,schtasks.exe,6100,schtasks.exe /query /fo list
+2027-01-14 09:26:04,SAL-LT-02,will.hayes,explorer.exe,4764,browser.exe,5000,browser.exe --type=renderer
+2027-01-14 09:26:44,SAL-LT-02,will.hayes,explorer.exe,4764,browser.exe,5252,browser.exe --type=renderer
+2027-01-14 09:34:38,FIN-LT-09,tara.singh,explorer.exe,5792,browser.exe,6028,browser.exe --type=renderer
+2027-01-14 09:48:59,OPS-LT-11,gus.meyer,explorer.exe,4228,EXCEL.EXE,4732,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 09:52:19,OPS-LT-11,gus.meyer,explorer.exe,4228,notepad.exe,4648,notepad.exe notes.txt
+2027-01-14 09:52:31,IT-LT-01,nate.olsen,explorer.exe,5336,browser.exe,5736,browser.exe --type=renderer
+2027-01-14 10:00:01,SAL-LT-02,will.hayes,explorer.exe,4764,EXCEL.EXE,5184,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 10:00:04,SAL-LT-02,SYSTEM,updater.exe,1410,schtasks.exe,6136,"schtasks.exe /create /tn ""Browser Update"" /tr ""C:\Program Files\Browser\updater.exe"" /sc daily"
+2027-01-14 10:02:58,SAL-LT-02,will.hayes,explorer.exe,4764,WINWORD.EXE,5176,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 10:08:12,SAL-LT-02,will.hayes,explorer.exe,4764,notepad.exe,5224,notepad.exe notes.txt
+2027-01-14 10:12:07,FIN-LT-07,priya.shah,explorer.exe,3044,EXCEL.EXE,3436,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 10:12:15,FIN-LT-07,priya.shah,explorer.exe,3044,notepad.exe,3220,notepad.exe notes.txt
+2027-01-14 10:19:50,SAL-LT-02,will.hayes,explorer.exe,4764,notepad.exe,5144,notepad.exe notes.txt
+2027-01-14 10:21:44,FIN-LT-07,priya.shah,explorer.exe,3044,Teams.exe,3464,Teams.exe
+2027-01-14 10:23:34,IT-LT-01,nate.olsen,explorer.exe,5336,browser.exe,5424,browser.exe --type=renderer
+2027-01-14 10:24:54,HR-LT-03,rosa.diaz,explorer.exe,3600,browser.exe,3884,browser.exe --type=renderer
+2027-01-14 10:30:19,FIN-LT-07,priya.shah,explorer.exe,3044,EXCEL.EXE,3480,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 10:31:58,HR-LT-03,rosa.diaz,explorer.exe,3600,Teams.exe,3968,Teams.exe
+2027-01-14 10:31:59,HR-LT-03,rosa.diaz,explorer.exe,3600,browser.exe,4052,browser.exe --type=renderer
+2027-01-14 10:36:20,HR-LT-03,rosa.diaz,OUTLOOK.EXE,3624,WINWORD.EXE,6180,WINWORD.EXE C:\Users\rosa.diaz\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\8K2LQ1\Invoice_88213.docm
+2027-01-14 10:36:48,FIN-LT-07,priya.shah,explorer.exe,3044,EXCEL.EXE,3316,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 10:42:00,FIN-LT-07,priya.shah,explorer.exe,3044,Teams.exe,3424,Teams.exe
+2027-01-14 10:42:08,FIN-LT-07,priya.shah,OUTLOOK.EXE,3076,WINWORD.EXE,6208,WINWORD.EXE C:\Users\priya.shah\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\8K2LQ1\Invoice_88213.docm
+2027-01-14 10:42:27,FIN-LT-07,priya.shah,WINWORD.EXE,6208,powershell.exe,6244,powershell.exe -NoProfile -WindowStyle Hidden -EncodedCommand SQBuAHYAbwBrAGUALQBXAGUAYgBSAGUAcQB1AGUAcwB0ACAAaAB0AHQAcABzADoALwAvAGMAZABuAC0AcwB5AG4AYwAuAGUAeABhAG0AcABsAGUALwB1AC4AdAB4AHQAIAAtAE8AdQB0AEYAaQBsAGUAIABDADoAXABVAHMAZQByAHMAXABQAHUAYgBsAGkAYwBcAHUAcABkAC4AagBzAA==
+2027-01-14 10:42:41,FIN-LT-07,priya.shah,powershell.exe,6244,schtasks.exe,6248,"schtasks.exe /create /tn ""Sync Update Check"" /tr ""wscript.exe C:\Users\Public\upd.js"" /sc minute /mo 5"
+2027-01-14 10:43:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6284,wscript.exe C:\Users\Public\upd.js
+2027-01-14 10:43:49,OPS-LT-11,gus.meyer,explorer.exe,4228,browser.exe,4584,browser.exe --type=renderer
+2027-01-14 10:46:56,IT-LT-01,nate.olsen,explorer.exe,5336,WINWORD.EXE,5588,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 10:48:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6300,wscript.exe C:\Users\Public\upd.js
+2027-01-14 10:51:44,FIN-LT-09,tara.singh,explorer.exe,5792,notepad.exe,6044,notepad.exe notes.txt
+2027-01-14 10:53:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6324,wscript.exe C:\Users\Public\upd.js
+2027-01-14 10:55:19,FIN-LT-09,tara.singh,explorer.exe,5792,EXCEL.EXE,5880,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 10:58:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6372,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:00:34,HR-LT-03,rosa.diaz,explorer.exe,3600,WINWORD.EXE,4204,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 11:01:18,FIN-LT-07,priya.shah,explorer.exe,3044,EXCEL.EXE,3512,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 11:03:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6404,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:08:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6452,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:13:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6460,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:15:38,OPS-LT-11,gus.meyer,explorer.exe,4228,notepad.exe,4676,notepad.exe notes.txt
+2027-01-14 11:17:55,IT-LT-01,nate.olsen,explorer.exe,5336,notepad.exe,5660,notepad.exe notes.txt
+2027-01-14 11:18:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6484,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:22:31,IT-LT-01,nate.olsen,explorer.exe,5336,Teams.exe,5596,Teams.exe
+2027-01-14 11:23:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6496,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:28:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6536,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:31:19,HR-LT-03,rosa.diaz,explorer.exe,3600,Teams.exe,4092,Teams.exe
+2027-01-14 11:33:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6540,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:35:55,SAL-LT-02,will.hayes,explorer.exe,4764,WINWORD.EXE,5260,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 11:37:19,OPS-LT-11,gus.meyer,explorer.exe,4228,Teams.exe,4356,Teams.exe
+2027-01-14 11:38:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6584,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:40:27,IT-LT-01,nate.olsen,explorer.exe,5336,notepad.exe,5496,notepad.exe notes.txt
+2027-01-14 11:40:41,OPS-LT-11,gus.meyer,explorer.exe,4228,WINWORD.EXE,4456,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 11:42:24,OPS-LT-11,gus.meyer,explorer.exe,4228,notepad.exe,4760,notepad.exe notes.txt
+2027-01-14 11:43:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6592,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:48:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6596,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:52:04,IT-LT-01,nate.olsen,explorer.exe,5336,WINWORD.EXE,5700,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 11:53:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6608,wscript.exe C:\Users\Public\upd.js
+2027-01-14 11:53:34,FIN-LT-09,tara.singh,explorer.exe,5792,WINWORD.EXE,6048,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 11:54:20,FIN-LT-07,priya.shah,explorer.exe,3044,notepad.exe,3248,notepad.exe notes.txt
+2027-01-14 11:54:32,FIN-LT-09,tara.singh,explorer.exe,5792,notepad.exe,6040,notepad.exe notes.txt
+2027-01-14 11:58:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6656,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:02:12,OPS-LT-11,gus.meyer,explorer.exe,4228,browser.exe,4476,browser.exe --type=renderer
+2027-01-14 12:03:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6668,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:03:08,IT-LT-01,nate.olsen,explorer.exe,5336,WINWORD.EXE,5760,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 12:06:29,FIN-LT-07,priya.shah,explorer.exe,3044,browser.exe,3284,browser.exe --type=renderer
+2027-01-14 12:08:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6716,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:08:04,SAL-LT-02,will.hayes,explorer.exe,4764,browser.exe,5052,browser.exe --type=renderer
+2027-01-14 12:13:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6732,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:14:36,IT-LT-01,nate.olsen,explorer.exe,5336,browser.exe,5440,browser.exe --type=renderer
+2027-01-14 12:18:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6768,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:21:35,OPS-LT-11,gus.meyer,explorer.exe,4228,EXCEL.EXE,4560,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 12:22:53,HR-LT-03,rosa.diaz,explorer.exe,3600,notepad.exe,4188,notepad.exe notes.txt
+2027-01-14 12:23:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6792,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:24:34,FIN-LT-09,tara.singh,explorer.exe,5792,WINWORD.EXE,6064,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 12:27:29,FIN-LT-09,tara.singh,explorer.exe,5792,EXCEL.EXE,5972,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 12:28:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6800,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:30:55,FIN-LT-07,priya.shah,explorer.exe,3044,notepad.exe,3336,notepad.exe notes.txt
+2027-01-14 12:33:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6844,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:37:03,OPS-LT-11,gus.meyer,explorer.exe,4228,notepad.exe,4720,notepad.exe notes.txt
+2027-01-14 12:38:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6876,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:43:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6912,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:44:25,SAL-LT-02,will.hayes,explorer.exe,4764,notepad.exe,5288,notepad.exe notes.txt
+2027-01-14 12:48:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6928,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:50:32,FIN-LT-09,tara.singh,explorer.exe,5792,WINWORD.EXE,5920,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 12:53:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,6964,wscript.exe C:\Users\Public\upd.js
+2027-01-14 12:55:48,FIN-LT-07,priya.shah,explorer.exe,3044,WINWORD.EXE,3568,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 12:58:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7004,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:03:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7044,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:06:55,HR-LT-03,rosa.diaz,explorer.exe,3600,notepad.exe,3932,notepad.exe notes.txt
+2027-01-14 13:08:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7052,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:13:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7080,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:18:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7116,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:19:24,OPS-LT-11,gus.meyer,explorer.exe,4228,notepad.exe,4512,notepad.exe notes.txt
+2027-01-14 13:20:07,OPS-LT-11,gus.meyer,explorer.exe,4228,Teams.exe,4416,Teams.exe
+2027-01-14 13:23:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7136,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:24:27,HR-LT-03,rosa.diaz,explorer.exe,3600,EXCEL.EXE,3700,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 13:28:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7184,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:33:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7220,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:38:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7260,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:41:48,FIN-LT-07,priya.shah,explorer.exe,3044,WINWORD.EXE,3236,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 13:42:12,FIN-LT-07,priya.shah,explorer.exe,3044,notepad.exe,3544,notepad.exe notes.txt
+2027-01-14 13:43:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7276,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:44:17,IT-LT-01,nate.olsen,explorer.exe,5336,EXCEL.EXE,5740,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 13:44:49,HR-LT-03,rosa.diaz,explorer.exe,3600,notepad.exe,4148,notepad.exe notes.txt
+2027-01-14 13:45:44,IT-LT-01,nate.olsen,explorer.exe,5336,browser.exe,5636,browser.exe --type=renderer
+2027-01-14 13:48:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7300,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:48:52,OPS-LT-11,gus.meyer,explorer.exe,4228,notepad.exe,4628,notepad.exe notes.txt
+2027-01-14 13:52:34,OPS-LT-11,gus.meyer,explorer.exe,4228,browser.exe,4712,browser.exe --type=renderer
+2027-01-14 13:53:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7312,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:55:16,FIN-LT-09,tara.singh,explorer.exe,5792,WINWORD.EXE,5964,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 13:56:54,FIN-LT-09,tara.singh,explorer.exe,5792,browser.exe,5960,browser.exe --type=renderer
+2027-01-14 13:58:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7324,wscript.exe C:\Users\Public\upd.js
+2027-01-14 13:59:18,HR-LT-03,rosa.diaz,explorer.exe,3600,Teams.exe,4124,Teams.exe
+2027-01-14 14:03:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7372,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:03:47,HR-LT-03,rosa.diaz,explorer.exe,3600,Teams.exe,3840,Teams.exe
+2027-01-14 14:05:13,SAL-LT-02,will.hayes,explorer.exe,4764,notepad.exe,4912,notepad.exe notes.txt
+2027-01-14 14:08:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7396,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:09:46,FIN-LT-09,tara.singh,explorer.exe,5792,notepad.exe,6004,notepad.exe notes.txt
+2027-01-14 14:13:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7412,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:18:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7460,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:20:13,HR-LT-03,rosa.diaz,explorer.exe,3600,notepad.exe,3788,notepad.exe notes.txt
+2027-01-14 14:23:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7484,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:23:01,OPS-LT-11,gus.meyer,explorer.exe,4228,browser.exe,4588,browser.exe --type=renderer
+2027-01-14 14:24:45,HR-LT-03,rosa.diaz,explorer.exe,3600,WINWORD.EXE,4068,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 14:26:08,OPS-LT-11,gus.meyer,explorer.exe,4228,browser.exe,4508,browser.exe --type=renderer
+2027-01-14 14:28:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7508,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:28:09,IT-LT-01,nate.olsen,explorer.exe,5336,notepad.exe,5560,notepad.exe notes.txt
+2027-01-14 14:33:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7516,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:36:12,HR-LT-03,rosa.diaz,explorer.exe,3600,EXCEL.EXE,3744,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 14:38:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7536,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:41:29,FIN-LT-09,tara.singh,explorer.exe,5792,WINWORD.EXE,5940,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 14:41:55,HR-LT-03,rosa.diaz,explorer.exe,3600,EXCEL.EXE,3820,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 14:43:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7572,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:48:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7576,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:50:01,OPS-LT-11,gus.meyer,explorer.exe,4228,Teams.exe,4376,Teams.exe
+2027-01-14 14:53:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7612,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:56:12,SAL-LT-02,will.hayes,explorer.exe,4764,WINWORD.EXE,4956,WINWORD.EXE C:\Shared\letter.docx
+2027-01-14 14:57:51,FIN-LT-09,tara.singh,explorer.exe,5792,Teams.exe,6060,Teams.exe
+2027-01-14 14:58:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7648,wscript.exe C:\Users\Public\upd.js
+2027-01-14 14:58:35,IT-LT-01,nate.olsen,explorer.exe,5336,Teams.exe,5524,Teams.exe
+2027-01-14 15:01:15,FIN-LT-07,priya.shah,explorer.exe,3044,EXCEL.EXE,3516,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 15:02:46,SAL-LT-02,will.hayes,explorer.exe,4764,Teams.exe,5096,Teams.exe
+2027-01-14 15:03:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7692,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:03:06,FIN-LT-07,priya.shah,explorer.exe,3044,browser.exe,3408,browser.exe --type=renderer
+2027-01-14 15:03:14,SAL-LT-02,will.hayes,explorer.exe,4764,Teams.exe,5244,Teams.exe
+2027-01-14 15:08:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7732,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:13:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7768,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:13:12,SAL-LT-02,will.hayes,explorer.exe,4764,EXCEL.EXE,5036,EXCEL.EXE C:\Shared\week-02.xlsx
+2027-01-14 15:17:35,SAL-LT-02,will.hayes,explorer.exe,4764,browser.exe,4960,browser.exe --type=renderer
+2027-01-14 15:18:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7780,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:23:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7816,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:25:35,OPS-LT-11,gus.meyer,explorer.exe,4228,Teams.exe,4332,Teams.exe
+2027-01-14 15:28:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7856,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:33:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7864,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:38:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7868,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:43:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7908,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:48:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7924,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:53:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,7960,wscript.exe C:\Users\Public\upd.js
+2027-01-14 15:58:00,FIN-LT-07,priya.shah,svchost.exe,1040,wscript.exe,8008,wscript.exe C:\Users\Public\upd.js

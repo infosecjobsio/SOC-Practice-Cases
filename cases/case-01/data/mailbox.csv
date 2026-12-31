@@ -1,0 +1,9 @@
+time,user,ip,action,detail
+2027-01-12 02:38:50,dana.ruiz,203.0.113.77,SearchMailbox,search: wire OR invoice OR payment
+2027-01-12 02:40:41,dana.ruiz,203.0.113.77,NewInboxRule,name: . | if subject contains: invoice | move to: RSS Feeds | mark as read: yes
+2027-01-12 02:44:19,dana.ruiz,203.0.113.77,SendMail,to: ap@bluefinch.example | subject: Updated bank details for invoice 4471
+2027-01-12 09:02:00,fay.brooks,192.0.2.10,NewInboxRule,name: Newsletters | if sender contains: news@ | move to: Reading | mark as read: no
+2027-01-12 09:40:00,gus.meyer,192.0.2.10,SendMail,to: team@parcelpine.example | subject: Dock schedule
+2027-01-12 10:15:00,hana.sato,192.0.2.10,SearchMailbox,search: holiday calendar
+2027-01-12 10:31:00,tara.singh,192.0.2.10,NewInboxRule,name: Invoices | if subject contains: invoice | move to: Accounts Payable | mark as read: no
+2027-01-12 11:05:00,dana.ruiz,192.0.2.10,SendMail,to: tara.singh@parcelpine.example | subject: Did you get my note?

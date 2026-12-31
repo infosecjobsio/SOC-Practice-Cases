@@ -1,0 +1,6 @@
+dest_name,used_for,owner
+mail.parcelpine.example,email,nate.olsen
+share.parcelpine.example,file share,nate.olsen
+vault.storage.example,backups,nate.olsen
+design-tool.example,drawings,kofi.mensah
+send-files.example,large files for customers,will.hayes

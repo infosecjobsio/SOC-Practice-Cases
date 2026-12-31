@@ -1,0 +1,94 @@
+{
+  "case": "case-02",
+  "title": "The overdue invoice",
+  "level": "intermediate",
+  "minutes": 45,
+  "questions": [
+    {
+      "ask": "Which computer did the alert come from? Give the host name.",
+      "accept": [
+        "FIN-LT-07"
+      ],
+      "hint": "In processes.csv, find powershell.exe with WINWORD.EXE as its parent.",
+      "why": "Word has no good reason to start PowerShell. That one pair is worth an alert by itself."
+    },
+    {
+      "ask": "Which file did the person open?",
+      "accept": [
+        "Invoice_88213.docm",
+        "invoice_88213",
+        "C:\\Users\\priya.shah\\AppData\\Local\\Microsoft\\Windows\\INetCache\\Content.Outlook\\8K2LQ1\\Invoice_88213.docm"
+      ],
+      "hint": "Look at the WINWORD.EXE row just before the PowerShell one.",
+      "why": "A .docm file can carry macros, which are small programs inside a document."
+    },
+    {
+      "ask": "The PowerShell command is encoded. Decode it. Which website does it download from?",
+      "accept": [
+        "cdn-sync.example",
+        "https://cdn-sync.example/u.txt",
+        "https://cdn-sync.example"
+      ],
+      "hint": "It's Base64 of UTF-16 text. The case page has a safe way to decode it.",
+      "why": "It saves a script to C:\\Users\\Public\\upd.js. Decoding only reads the command and doesn't run it."
+    },
+    {
+      "ask": "What's the name of the scheduled task it made?",
+      "accept": [
+        "Sync Update Check"
+      ],
+      "hint": "Look for schtasks.exe with /create and check which process started it.",
+      "why": "The task starts the script again every 5 minutes, even after a restart. That's called persistence."
+    },
+    {
+      "ask": "How many minutes pass between the regular check-ins to that website?",
+      "accept": [
+        "5",
+        "5 minutes",
+        "five",
+        "five minutes",
+        "5 min",
+        "5 mins"
+      ],
+      "hint": "In network.csv, keep only wscript.exe rows and compare the times. The task's own settings say it too.",
+      "why": "A person doesn't visit a site every 5 minutes with almost the same size each time. This is beaconing."
+    },
+    {
+      "ask": "One upload to that site is far bigger than the rest. How many bytes?",
+      "accept": [
+        "7340032",
+        "7340032 bytes"
+      ],
+      "hint": "Sort the rows for that site by bytes_out.",
+      "why": "That's 7 MB leaving a finance laptop. Assume files were taken until you can show they weren't."
+    },
+    {
+      "ask": "How many people got the email in their inbox? Don't count quarantined ones.",
+      "accept": [
+        "3",
+        "three",
+        "3 people"
+      ],
+      "hint": "In mail.csv, look for the same subject and the status delivered.",
+      "why": "Priya, Tara and Rosa. The sender is parcel-pine.example with a hyphen, which isn't the company."
+    },
+    {
+      "ask": "One other person opened the document too. Did Word start another program on that computer? Type yes or no.",
+      "accept": [
+        "no",
+        "n"
+      ],
+      "hint": "Find the host with the second Invoice_88213.docm row and look at what WINWORD.EXE started there.",
+      "why": "Rosa opened it on HR-LT-03, and Word started nothing else. A macro can still run inside Word, so check that computer and tell Rosa."
+    },
+    {
+      "ask": "What do you do first with FIN-LT-07? A: isolate it from the network. B: turn it off. C: delete upd.js and close the ticket.",
+      "accept": [
+        "A",
+        "a: isolate it from the network"
+      ],
+      "hint": "One of these stops the traffic and keeps the evidence in memory.",
+      "why": "Isolating stops the check-ins and keeps memory for the investigation. Turning it off loses that memory."
+    }
+  ]
+}

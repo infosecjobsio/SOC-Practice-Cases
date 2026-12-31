@@ -1,0 +1,10 @@
+time,from,to,subject,attachment,status
+2027-01-14 08:10:00,office@parcelpine.example,will.hayes@parcelpine.example,Lunch order,,delivered
+2027-01-14 09:39:00,office@parcelpine.example,gus.meyer@parcelpine.example,Dock schedule,dock.xlsx,delivered
+2027-01-14 10:31:06,billing@parcel-pine.example,priya.shah@parcelpine.example,Overdue invoice 88213,Invoice_88213.docm,delivered
+2027-01-14 10:31:07,billing@parcel-pine.example,tara.singh@parcelpine.example,Overdue invoice 88213,Invoice_88213.docm,delivered
+2027-01-14 10:31:48,billing@parcel-pine.example,rosa.diaz@parcelpine.example,Overdue invoice 88213,Invoice_88213.docm,delivered
+2027-01-14 10:32:09,billing@parcel-pine.example,ben.carter@parcelpine.example,Overdue invoice 88213,Invoice_88213.docm,quarantined
+2027-01-14 10:32:20,billing@parcel-pine.example,dana.ruiz@parcelpine.example,Overdue invoice 88213,Invoice_88213.docm,quarantined
+2027-01-14 11:50:00,office@parcelpine.example,tara.singh@parcelpine.example,January statement,statement.pdf,delivered
+2027-01-14 13:02:00,office@parcelpine.example,nate.olsen@parcelpine.example,Laptop return,,delivered

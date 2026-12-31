@@ -1,0 +1,95 @@
+{
+  "case": "case-03",
+  "title": "The midnight upload",
+  "level": "intermediate",
+  "minutes": 30,
+  "questions": [
+    {
+      "ask": "Which computer set off the alert? Give the host name.",
+      "accept": [
+        "BKP-SRV-01"
+      ],
+      "hint": "Add up bytes_out for each host.",
+      "why": "It sent far more than every other computer put together."
+    },
+    {
+      "ask": "How many GB did it send? Use 1 GB = 1,000,000,000 bytes and round to a whole number.",
+      "accept": [
+        "44",
+        "44 gb",
+        "44gb",
+        "44.28",
+        "44.3"
+      ],
+      "hint": "Add bytes_out for that host and divide by 1,000,000,000.",
+      "why": "44 GB is a lot, but size alone doesn't make it bad."
+    },
+    {
+      "ask": "Which change ticket covers it?",
+      "accept": [
+        "CHG-2041",
+        "2041"
+      ],
+      "hint": "In changes.csv, match the host, the account, the destination and the date.",
+      "why": "All four match. Checking only one of them isn't enough."
+    },
+    {
+      "ask": "Did the whole upload happen inside the approved time window? Type yes or no.",
+      "accept": [
+        "yes",
+        "y"
+      ],
+      "hint": "Compare the first and last row for that host with the ticket's start and end.",
+      "why": "It ran from 23:04 to 02:17, inside 23:00 to 04:00."
+    },
+    {
+      "ask": "So was that alert an attack or a false alarm?",
+      "accept": [
+        "false alarm",
+        "false positive",
+        "benign",
+        "normal",
+        "benign true positive"
+      ],
+      "hint": "Everything matched an approved ticket.",
+      "why": "Close it, and write down the ticket number as your reason."
+    },
+    {
+      "ask": "Now look for what didn't set off an alert. One other computer sent more than 500 MB to a site that isn't on the approved list. Which one?",
+      "accept": [
+        "ENG-LT-04"
+      ],
+      "hint": "Total bytes_out by host and dest_name, then compare each dest_name with approved-destinations.csv.",
+      "why": "It stayed under the alert's 10 GB limit, so nothing fired."
+    },
+    {
+      "ask": "Which site did it send to?",
+      "accept": [
+        "my-drive-box.example"
+      ],
+      "hint": "It's the dest_name on those six rows.",
+      "why": "It's a personal storage site that nobody approved."
+    },
+    {
+      "ask": "How many MB went there? Use 1 MB = 1,000,000 bytes and round to a whole number.",
+      "accept": [
+        "965",
+        "965 mb",
+        "965mb",
+        "964.87",
+        "964.9"
+      ],
+      "hint": "Add bytes_out for the six rows and divide by 1,000,000.",
+      "why": "Six uploads in 18 minutes, starting at 21:47 on a Friday."
+    },
+    {
+      "ask": "What do you do next? A: message the person and ask what they took. B: pass it to your lead with the facts and don't contact the person. C: ignore it because no alert fired.",
+      "accept": [
+        "B",
+        "b: pass it to your lead with the facts and don't contact the person"
+      ],
+      "hint": "There may be a fair reason, or it may be theft. Who decides how to ask?",
+      "why": "You know what left and not why. Your lead decides whether to bring in HR or legal, and a warning could make someone delete evidence."
+    }
+  ]
+}

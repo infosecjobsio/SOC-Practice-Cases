@@ -1,0 +1,97 @@
+{
+  "case": "case-01",
+  "title": "The 2 AM approval",
+  "level": "beginner",
+  "minutes": 30,
+  "questions": [
+    {
+      "ask": "Which IP address was guessing passwords overnight?",
+      "accept": [
+        "203.0.113.77"
+      ],
+      "hint": "Keep only the rows where the reason is wrong password, then count them by ip.",
+      "why": "It failed 32 times in about 16 minutes. Nobody else comes close."
+    },
+    {
+      "ask": "How many different accounts did that address try?",
+      "accept": [
+        "33",
+        "33 accounts"
+      ],
+      "hint": "Keep only the rows from that ip and count each user once. Include the one that got further.",
+      "why": "One guess at each of 33 accounts is password spraying. One guess per account never trips a lockout."
+    },
+    {
+      "ask": "Which account did it get into? Give the username.",
+      "accept": [
+        "dana.ruiz",
+        "dana ruiz",
+        "dana",
+        "dana.ruiz@parcelpine.example"
+      ],
+      "hint": "Look for a row from that ip where the reason isn't wrong password.",
+      "why": "The password for dana.ruiz was right on the first guess."
+    },
+    {
+      "ask": "How many times did that person deny the MFA prompt before one was approved?",
+      "accept": [
+        "5",
+        "five",
+        "5 times"
+      ],
+      "hint": "Count the rows where the reason is MFA denied by user.",
+      "why": "Five denials in under four minutes and then a yes. Sending prompts until someone gives in is called MFA fatigue."
+    },
+    {
+      "ask": "What time was the MFA prompt approved? Use HH:MM:SS.",
+      "accept": [
+        "02:34:38",
+        "2:34:38",
+        "02:34:38 am",
+        "2:34:38 am",
+        "2027-01-12 02:34:38"
+      ],
+      "hint": "It's the first success from that ip.",
+      "why": "Write this time down. Everything the account did after 02:34:38 is suspect."
+    },
+    {
+      "ask": "The attacker made an inbox rule. Which folder does it hide messages in?",
+      "accept": [
+        "RSS Feeds",
+        "rss feed",
+        "rss"
+      ],
+      "hint": "Open mailbox.csv and look for NewInboxRule from the same ip.",
+      "why": "The rule hides any mail about an invoice in a folder nobody opens. That way Dana doesn't see the replies."
+    },
+    {
+      "ask": "Which outside address did the attacker write to from the account?",
+      "accept": [
+        "ap@bluefinch.example"
+      ],
+      "hint": "Look for SendMail from the same ip.",
+      "why": "It says the bank details changed. Call that company today, by phone, before they pay the wrong account."
+    },
+    {
+      "ask": "ed.novak failed six times in a row at 8 AM. Is that an attack or a normal mistake? Type attack or mistake.",
+      "accept": [
+        "mistake",
+        "normal mistake",
+        "normal",
+        "benign",
+        "false positive"
+      ],
+      "hint": "Check which address Ed used for the rest of the day and how it ended.",
+      "why": "The failures came from the same address Ed used all day and ended with a help desk password reset."
+    },
+    {
+      "ask": "What do you do first? A: email Dana and wait. B: end Dana's sessions and reset the password. C: delete the inbox rule and close the ticket.",
+      "accept": [
+        "B",
+        "b: end dana's sessions and reset the password"
+      ],
+      "hint": "Which one stops someone who's signed in right now?",
+      "why": "Cut off access first. A password reset alone can leave an open session working, so end the sessions too."
+    }
+  ]
+}
